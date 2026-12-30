@@ -21,7 +21,7 @@ Krok jest ukończony, gdy przechodzą testy jego modułu oraz lint i typy. Każd
 
 ## Status
 
-Ukończone: 0–12.
+Ukończone: 0–13. Strona: https://kezman9.github.io/tabliczka/
 
 ## Poza zakresem
 
