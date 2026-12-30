@@ -21,7 +21,7 @@ Krok jest ukończony, gdy przechodzą testy jego modułu oraz lint i typy. Każd
 
 ## Status
 
-Ukończone: 0 (plan zaakceptowany 2026-12-30).
+Ukończone: 0–12.
 
 ## Poza zakresem
 

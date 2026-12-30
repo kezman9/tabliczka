@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#1d55d6"/>
+  <g transform="translate(256 256) scale(1) translate(-256 -256)">
+  <g transform="translate(96 96)">
+    <rect width="150" height="150" rx="26" fill="#a97c00"/>
+    <rect width="150" height="122" rx="26" fill="#ffc928"/>
+  </g>
+  <g transform="translate(266 96)">
+    <rect width="150" height="150" rx="26" fill="#8ea4d8"/>
+    <rect width="150" height="122" rx="26" fill="#ffffff"/>
+  </g>
+  <g transform="translate(96 266)">
+    <rect width="150" height="150" rx="26" fill="#8ea4d8"/>
+    <rect width="150" height="122" rx="26" fill="#ffffff"/>
+  </g>
+  <g transform="translate(266 266)">
+    <rect width="150" height="150" rx="26" fill="#a8460f"/>
+    <rect width="150" height="122" rx="26" fill="#ff8a3d"/>
+  </g><path d="M141 127l60 60M201 127l-60 60" stroke="#131a2b" stroke-width="22" stroke-linecap="round"/><path d="M305 327h72" stroke="#131a2b" stroke-width="20" stroke-linecap="round"/><circle cx="341" cy="297" r="13" fill="#131a2b"/><circle cx="341" cy="357" r="13" fill="#131a2b"/></g>
+</svg>
