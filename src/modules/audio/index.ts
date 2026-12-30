@@ -1,0 +1,5 @@
+export { factToSpeech, factWithAnswerToSpeech, numberToWords } from './words'
+export type { SpeakOptions, Speaker, SpeakerDeps, VoiceInfo } from './speaker'
+export { browserSpeakerDeps, createSpeaker } from './speaker'
+export type { Sfx, SfxName } from './sfx'
+export { createSfx } from './sfx'
