@@ -4,7 +4,7 @@
 
 Pełne, żywe kolory, grube krawędzie i kafle z ciemniejszym dolnym bokiem, który znika po naciśnięciu. Ten sam klocek jest kaflem odpowiedzi, kostką w wizualizacji i polem macierzy.
 
-- **Kolory** są zmiennymi CSS w `src/index.css`. Mnożenie jest niebieskie, dzielenie pomarańczowe, gwiazdki żółte. Zieleń i czerwień oznaczają wyłącznie wynik odpowiedzi.
+- **Kolory** są zmiennymi CSS w `src/index.css`. Mnożenie jest niebieskie, dzielenie pomarańczowe, gwiazdki żółte. Zieleń i czerwień oznaczają wynik odpowiedzi, a czerwień także przycisk kasowania danych.
 - **Kontrast:** tekst co najmniej 4,5:1, krawędzie elementów co najmniej 3:1, w obu motywach.
 - **Motyw:** jasny, ciemny lub systemowy, zapisany w profilu.
 - **Pismo:** jeden czytelny, zaokrąglony krój z polskimi znakami, dołączony lokalnie. Działanie jest największym elementem ekranu.

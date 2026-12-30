@@ -38,7 +38,7 @@ export default tseslint.config(
   { ignores: ['dist', 'dev-dist', 'coverage', 'node_modules', '.claude'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
-  { files: ['scripts/**'], languageOptions: { globals: { console: 'readonly', URL: 'readonly' } } },
+  { files: ['scripts/**'], languageOptions: { globals: { console: 'readonly', URL: 'readonly', Buffer: 'readonly' } } },
   {
     files: ['src/**/*.{ts,tsx}'],
     plugins: { 'react-hooks': reactHooks },
