@@ -12,8 +12,6 @@ const TENS = [
 const HUNDREDS = [
   '', 'sto', 'dwieście', 'trzysta', 'czterysta', 'pięćset', 'sześćset', 'siedemset', 'osiemset', 'dziewięćset',
 ]
-/** Dopełniacz po „przez” ma formę biernika, inną niż mianownik tylko dla 1. */
-const DIVISOR: Record<number, string> = { 1: 'jeden' }
 
 /** Liczebnik główny dla 0–999. */
 export function numberToWords(n: number): string {

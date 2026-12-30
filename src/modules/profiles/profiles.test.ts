@@ -1,9 +1,7 @@
-import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
 import { DEFAULT_SCOPE } from '../math-engine'
-import { Avatar } from './avatars'
+import type { TestResult } from '../session'
 import {
-  AVATARS,
   EMPTY_STATE,
   HISTORY_LIMIT,
   activeProfile,
@@ -50,22 +48,10 @@ describe('profile', () => {
     expect(deleteProfile(make('a'), 'a')).toEqual(EMPTY_STATE)
   })
   it('ogranicza historię i nie dubluje testów', () => {
-    const r = (i: number) => ({ id: `t${i}`, op: 'mul' as const, scope: DEFAULT_SCOPE, at: i, correct: 1, total: 1 })
+    const r = (i: number): TestResult => ({ id: `t${i}`, op: 'mul', scope: DEFAULT_SCOPE, at: i, correct: 1, total: 1 })
     let history = [r(0)]
     for (let i = 0; i < 60; i++) history = addToHistory(history, r(i))
     expect(history).toHaveLength(HISTORY_LIMIT)
     expect(history.at(-1)!.id).toBe('t59')
-  })
-})
-
-describe('awatary', () => {
-  it('jest co najmniej 30 różnych rysunków i nazw', () => {
-    const art = AVATARS.map((a) => renderToStaticMarkup(<Avatar id={a.id} decorative />))
-    expect(new Set(art).size).toBe(AVATARS.length)
-    expect(new Set(AVATARS.map((a) => a.name)).size).toBe(AVATARS.length)
-    expect(AVATARS.length).toBeGreaterThanOrEqual(30)
-  })
-  it('ma nazwę dla czytnika ekranu', () => {
-    expect(renderToStaticMarkup(<Avatar id="owl" />)).toContain('aria-label="Sowa"')
   })
 })

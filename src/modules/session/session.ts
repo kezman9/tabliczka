@@ -61,10 +61,10 @@ export type SessionEvent =
 function fillQueue(pool: readonly Fact[], mastery: Mastery, length: number, rng: Rng): Fact[] {
   const queue: Fact[] = []
   while (pool.length > 0 && queue.length < length) {
-    const batch = pickWeighted(pool, mastery, length - queue.length, rng)
+    const batch = pickWeighted(pool, mastery, pool.length, rng)
     const last = queue.at(-1)
     if (last && batch.length > 1 && factKey(batch[0]!) === factKey(last)) batch.push(batch.shift()!)
-    queue.push(...batch)
+    queue.push(...batch.slice(0, length - queue.length))
   }
   return queue
 }
