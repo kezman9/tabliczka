@@ -1,0 +1,12 @@
+# sekrety
+.env
+.env.*
+!.env.example
+
+node_modules/
+dist/
+dev-dist/
+coverage/
+*.log
+.DS_Store
+.claude/
