@@ -81,6 +81,18 @@ describe('profile', () => {
   })
 })
 
+describe('powrót do Polany', () => {
+  const link = () => screen.queryByRole('link', { name: 'Wróć do Polany' })
+  it.each([undefined, profileState()])('jest na ekranie startowym', (state) => {
+    start(state)
+    expect(link()?.getAttribute('href')).toBe('https://kezman9.github.io/')
+  })
+  it('nie ma go w trakcie nauki', () => {
+    start(profileState(), '/nauka/start')
+    expect(link()).toBeNull()
+  })
+})
+
 describe('nauka', () => {
   it('po błędzie pokazuje poprawną odpowiedź, wyjaśnienie i czeka na „Dalej”', () => {
     const { saved, speaker } = start(profileState(), '/nauka/start')

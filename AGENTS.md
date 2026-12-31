@@ -25,3 +25,4 @@ Stan prac i kolejność kroków: `docs/IMPLEMENTATION_PLAN.md`.
 8. Nazwy w kodzie są po angielsku, teksty interfejsu po polsku.
 9. `.env` zawiera token. Nie wypisuj go, nie commituj i nie używaj w aplikacji ani w workflow.
 10. Repozytorium jest publiczne. Nie umieszczaj w nim imienia dziecka ani eksportów postępów.
+11. Domek na ekranie startowym prowadzi do Polany (https://kezman9.github.io/), wspólnej strony z grami. Zostaw go tam i nie dodawaj w trakcie gry.

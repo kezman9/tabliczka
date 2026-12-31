@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { totalStars } from '../../mastery'
 import { changeAvatar, createProfile, deleteProfile, renameProfile, setActiveProfile, type Profile } from '../../profiles'
 import { Avatar } from '../../profiles/avatars'
-import { Brick, Card, IconButton, Screen } from '../components/basics'
+import { Brick, Card, IconButton, PolanaLink, Screen } from '../components/basics'
 import { Dialog } from '../components/Dialog'
 import { ProfileForm } from '../components/ProfileForm'
 import { ImportButton, downloadProfiles } from '../components/transfer'
@@ -13,7 +13,10 @@ export function Welcome() {
   const { setState, warning } = useApp()
   return (
     <main className="screen">
-      <h1 className="text-3xl font-bold">Cześć! Kto się uczy?</h1>
+      <header className="flex items-center gap-2">
+        <PolanaLink />
+        <h1 className="text-3xl font-bold">Cześć! Kto się uczy?</h1>
+      </header>
       {warning && <p role="alert" className="card font-semibold">{warning}</p>}
       <Card>
         <ProfileForm submitLabel="Zaczynamy" onSubmit={(name, avatarId) => setState((s) => createProfile(s, { id: newId(), name, avatarId, now: Date.now() }))} />

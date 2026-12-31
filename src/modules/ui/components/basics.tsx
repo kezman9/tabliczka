@@ -27,6 +27,15 @@ export function IconButton({ icon, label, ...rest }: { icon: IconName; label: st
   )
 }
 
+/** Wyjście do Polany, wspólnej strony z grami. Tylko na ekranie startowym. */
+export function PolanaLink() {
+  return (
+    <a href="https://kezman9.github.io/" className="icon-button" aria-label="Wróć do Polany" title="Wróć do Polany">
+      <Icon name="home" size={28} />
+    </a>
+  )
+}
+
 const starWord = (n: number) => (n === 1 ? 'gwiazdka' : n >= 2 && n <= 4 ? 'gwiazdki' : 'gwiazdek')
 
 export function Stars({ count }: { count: number }) {

@@ -1,7 +1,7 @@
 import { factsInScope, scopeText } from '../../math-engine'
 import { progressOf } from '../../mastery'
 import { Avatar } from '../../profiles/avatars'
-import { Brick, ProgressBar } from '../components/basics'
+import { Brick, PolanaLink, ProgressBar } from '../components/basics'
 import { Icon } from '../components/Icon'
 import { OpToggle, scopeProblemText } from '../components/pickers'
 import { useApp, useProfile } from '../state/context'
@@ -19,11 +19,14 @@ export function Home() {
       <h1 className="sr-only">Tabliczka mnożenia</h1>
       <div className="grid content-start gap-4">
         {warning && <p role="alert" className="card font-semibold">{warning}</p>}
-        <button type="button" className="profile-button" onClick={() => go('profile')}>
-          <Avatar id={avatarId} size={64} decorative />
-          <span className="min-w-0 flex-1 truncate text-2xl font-bold">{name}</span>
-          <span className="muted">Profile</span>
-        </button>
+        <div className="flex items-center gap-2">
+          <PolanaLink />
+          <button type="button" className="profile-button min-w-0" onClick={() => go('profile')}>
+            <Avatar id={avatarId} size={64} decorative />
+            <span className="min-w-0 flex-1 truncate text-2xl font-bold">{name}</span>
+            <span className="muted">Profile</span>
+          </button>
+        </div>
         <OpToggle />
         <div className="grid gap-1.5">
           <div className="flex justify-between gap-2 font-semibold">
